@@ -1,0 +1,14 @@
+# torch는 여기서 설치하지 않는다 — CUDA 버전 torch가 이미 깔린 환경에 아래만 추가 설치.
+# (윈도우에서 pip로 torch를 받으면 CPU 전용이 깔려 CUDA 환경이 깨질 수 있음)
+segmentation-models-pytorch>=0.4
+timm
+numpy
+scipy
+scikit-image
+pillow
+rasterio>=1.3
+geopandas>=0.14
+pyogrio
+shapely>=2.0
+pyproj
+matplotlib
