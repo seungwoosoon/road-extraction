@@ -1,7 +1,13 @@
-# 위성영상 도로 추출 — CNN vs Transformer
+# 위성영상 도로 추출 — CNN vs Transformer 
 
 위성영상에서 도로를 찾아내고, 결과를 도로망(중심선 + 길이·폭)으로 바꾼다.
 크기가 같은 U-Net(CNN)과 SegFormer(Transformer)를 같은 조건으로 학습해 비교했다.
+
+## AI 활용
+
+코드는 AI(Claude)와 함께 작성했다.
+무엇을 비교할지(같은 크기의 CNN vs Transformer) 정하고, 학습을 돌리고, 결과를 확인·해석하는 건 직접 했다.
+'부딪힌 문제'는 직접 돌리면서 발견했고, AI와 원인을 찾아 고쳤다.
 
 ## 왜
 
